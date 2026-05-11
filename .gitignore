@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+
+# Build outputs
+out
+dist
+
+# electron-vite / TypeScript build info
+tsconfig.node.tsbuildinfo
+tsconfig.web.tsbuildinfo
+
+# electron-store data (user settings, not source)
+*.json.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode
+.idea
+
+# Scratch / throwaway scripts
+scratch
+
+# Logs
+*.log
+npm-debug.log*
